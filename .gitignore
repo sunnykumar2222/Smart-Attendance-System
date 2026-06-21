@@ -1,0 +1,19 @@
+# Environment variables & secrets
+.env
+
+# Database files
+site.db
+instance/
+*.db
+
+# Face recognition data (privacy)
+face_encodings.pkl
+dataset/
+
+# Python junk files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+attendance_env/

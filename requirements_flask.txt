@@ -1,0 +1,14 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.1.1
+Flask-Login==0.6.3
+Flask-WTF==1.2.1
+Werkzeug==2.3.7
+python-dotenv==1.0.0
+twilio
+Flask-APScheduler
+streamlit
+opencv-python
+face_recognition
+numpy
+requests
+pytz

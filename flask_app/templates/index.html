@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - College Attendance System{% endblock %}
+
+{% block content %}
+<div class="dashboard-container">
+    <h2>Welcome, {{ current_user.username }}!</h2>
+    <div class="dashboard-stats">
+        <div class="stat-card">
+            <h3>Total Students</h3>
+            <p>{{ total_students }}</p>
+        </div>
+        <div class="stat-card">
+            <h3>Students Marked Present Today</h3>
+            <p>{{ today_attendance_count }}</p>
+        </div>
+    </div>
+    <div class="dashboard-actions">
+        <h3>Admin Actions</h3>
+        <p>From here, you can manage students and attendance data.</p>
+        <ul>
+            <li><a href="{{ url_for('main.register_student') }}" class="button">Register New Student</a></li>
+            </ul>
+        <p class="instruction-text">
+            <strong>Important:</strong> After registering new students or adding/removing images in the `dataset` folder, you MUST trigger the "Encode Faces" process.
+            This is done through the Streamlit app. Look for the "Encode Faces" button there.
+        </p>
+    </div>
+</div>
+{% endblock %}
