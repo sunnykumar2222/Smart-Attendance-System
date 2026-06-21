@@ -42,7 +42,7 @@ CollegeAttendanceSystem/
 
 ├── flask_app/
 
-│   ├── init.py         # App factory, Twilio + scheduler setup
+│   ├── __init__.py         # App factory, Twilio + scheduler setup
 
 │   ├── config.py            # Configuration settings
 
